@@ -1,0 +1,155 @@
+.song-list {
+  padding: 2rem;
+  padding-bottom: 150px;
+}
+
+.song-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.song-list-header h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.offline-indicator {
+  padding: 0.5rem 1rem;
+  background: #1a1a1a;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.search-bar {
+  margin-bottom: 1.5rem;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #1db954;
+}
+
+.song-list-loading,
+.no-songs {
+  text-align: center;
+  padding: 3rem;
+  color: #999;
+}
+
+.songs-container {
+  background: #1a1a1a;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.songs-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.songs-table thead {
+  background: #0a0a0a;
+  border-bottom: 1px solid #333;
+}
+
+.songs-table th {
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+  color: #999;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.songs-table th:first-child {
+  width: 50px;
+  text-align: center;
+}
+
+.songs-table th:last-child {
+  width: 100px;
+  text-align: right;
+}
+
+.songs-table tbody tr {
+  cursor: pointer;
+  transition: background 0.2s;
+  border-bottom: 1px solid #222;
+}
+
+.songs-table tbody tr:hover {
+  background: #252525;
+}
+
+.songs-table tbody tr.active {
+  background: #1a3a2a;
+}
+
+.songs-table td {
+  padding: 1rem;
+}
+
+.songs-table td:first-child {
+  text-align: center;
+  color: #999;
+}
+
+.songs-table td:last-child {
+  text-align: right;
+  color: #999;
+}
+
+.song-title-cell {
+  font-weight: 600;
+}
+
+.song-title-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.playing-icon {
+  font-size: 0.875rem;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@media (max-width: 768px) {
+  .song-list {
+    padding: 1rem;
+  }
+
+  .songs-table th,
+  .songs-table td {
+    padding: 0.75rem 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  .songs-table th:nth-child(4),
+  .songs-table td:nth-child(4) {
+    display: none;
+  }
+}
